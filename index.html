@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>JavaScript Learning Platform</title>
+
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+
+  <header class="header">
+
+    <div class="logo">
+      <span class="logo-symbol">&lt;/&gt;</span>
+      <span>CodeLearn</span>
+    </div>
+
+    <div class="lesson-title">
+      Introduction to JavaScript
+    </div>
+
+    <button class="editor-button" id="editorButton">
+      Interactive Editor
+    </button>
+
+  </header>
+
+
+  <!-- ================= PROGRESS ================= -->
+
+  <div class="progress-container">
+
+    <div class="progress-label">
+      <span>JavaScript Basics</span>
+      <span id="progressText">20% complete</span>
+    </div>
+
+    <div class="progress-bar">
+      <div
+        class="progress-fill"
+        id="progressFill">
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- ================= MAIN CONTENT ================= -->
+
+  <main class="page">
+
+    <section class="lesson">
+
+      <p class="lesson-number">
+        LESSON 04
+      </p>
+
+      <h1>
+        What Are Variables, and What Are Guidelines
+        for Naming JavaScript Variables?
+      </h1>
+
+
+      <p>
+        Variables are containers that allow you to store and
+        work with information in your JavaScript programs.
+      </p>
+
+
+      <!-- ================= VARIABLES ================= -->
+
+      <h2>
+        What Are Variables in JavaScript?
+      </h2>
+
+      <p>
+        In JavaScript, variables can store information such as
+        numbers, text, objects, and other values.
+      </p>
+
+      <p>
+        You can think of a variable as a labeled box that
+        contains a value.
+      </p>
+
+
+      <!-- ================= CODE EXAMPLE ================= -->
+
+      <div class="code-window">
+
+        <div class="code-header">
+
+          <span>JavaScript</span>
+
+          <button
+            class="copy-button"
+            data-code="let score = 100;">
+            Copy
+          </button>
+
+        </div>
+
+        <pre><code>let score = 100;</code></pre>
+
+      </div>
+
+
+      <!-- ================= DECLARING VARIABLES ================= -->
+
+      <h2>
+        Declaring a Variable with let
+      </h2>
+
+      <p>
+        One way to declare a variable is by using the
+        <strong>let</strong> keyword.
+      </p>
+
+      <p>
+        After declaring a variable, you can assign a value to it.
+      </p>
+
+
+      <div class="code-window">
+
+        <div class="code-header">
+
+          <span>JavaScript</span>
+
+          <button
+            class="copy-button"
+            data-code="let age;
+age = 18;">
+            Copy
+          </button>
+
+        </div>
+
+<pre><code>let age;
+
+age = 18;</code></pre>
+
+      </div>
+
+
+      <!-- ================= ASSIGNING VALUES ================= -->
+
+      <h2>
+        Reassigning Variable Values
+      </h2>
+
+      <p>
+        Variables declared with <strong>let</strong> can have
+        their values changed later.
+      </p>
+
+
+      <div class="code-window">
+
+        <div class="code-header">
+
+          <span>JavaScript</span>
+
+          <button
+            class="copy-button"
+            data-code="let score = 50;
+score = 100;">
+            Copy
+          </button>
+
+        </div>
+
+<pre><code>let score = 50;
+
+score = 100;</code></pre>
+
+      </div>
+
+
+      <!-- ================= GUIDELINES ================= -->
+
+      <h2>
+        Guidelines for Naming Variables
+      </h2>
+
+      <p>
+        Good variable names make programs easier to read
+        and understand.
+      </p>
+
+      <ul class="guidelines">
+
+        <li>
+          Use descriptive names.
+        </li>
+
+        <li>
+          Use camelCase for multiple words.
+        </li>
+
+        <li>
+          Do not use spaces inside variable names.
+        </li>
+
+        <li>
+          Avoid JavaScript reserved words.
+        </li>
+
+        <li>
+          Variable names are case-sensitive.
+        </li>
+
+      </ul>
+
+
+      <!-- ================= INTERACTIVE QUESTION ================= -->
+
+      <section class="question-card">
+
+        <div class="question-label">
+          QUESTION
+        </div>
+
+        <h2>
+          Which keyword can be used to declare
+          a variable in JavaScript?
+        </h2>
+
+
+        <div class="answers">
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question1"
+              value="const">
+
+            <span>const</span>
+
+          </label>
+
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question1"
+              value="let">
+
+            <span>let</span>
+
+          </label>
+
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question1"
+              value="variable">
+
+            <span>variable</span>
+
+          </label>
+
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question1"
+              value="new">
+
+            <span>new</span>
+
+          </label>
+
+        </div>
+
+
+        <button
+          class="check-button"
+          id="checkAnswer">
+
+          Check answer
+
+        </button>
+
+
+        <div
+          class="feedback"
+          id="feedback">
+        </div>
+
+      </section>
+
+
+      <!-- ================= SECOND QUESTION ================= -->
+
+      <section class="question-card">
+
+        <div class="question-label">
+          PRACTICE
+        </div>
+
+        <h2>
+          Which variable name is easiest to understand?
+        </h2>
+
+
+        <div class="answers">
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question2"
+              value="x">
+
+            <span>x</span>
+
+          </label>
+
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question2"
+              value="userAge">
+
+            <span>userAge</span>
+
+          </label>
+
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question2"
+              value="aaa">
+
+            <span>aaa</span>
+
+          </label>
+
+
+          <label class="answer">
+
+            <input
+              type="radio"
+              name="question2"
+              value="thing">
+
+            <span>thing</span>
+
+          </label>
+
+        </div>
+
+
+        <button
+          class="check-button"
+          id="checkAnswer2">
+
+          Check answer
+
+        </button>
+
+
+        <div
+          class="feedback"
+          id="feedback2">
+        </div>
+
+      </section>
+
+
+      <!-- ================= CODE CHALLENGE ================= -->
+
+      <section class="challenge">
+
+        <div class="challenge-header">
+
+          <span>
+            CODING CHALLENGE
+          </span>
+
+          <span>
+            JavaScript
+          </span>
+
+        </div>
+
+
+        <h2>
+          Create a variable called <code>userName</code>
+          and give it a value.
+        </h2>
+
+
+        <textarea
+          id="codeEditor"
+          spellcheck="false">let userName = "Alex";</textarea>
+
+
+        <div class="challenge-controls">
+
+          <button
+            class="run-button"
+            id="runCode">
+
+            Run code
+
+          </button>
+
+          <button
+            class="reset-button"
+            id="resetCode">
+
+            Reset
+
+          </button>
+
+        </div>
+
+
+        <div class="output">
+
+          <div class="output-title">
+            OUTPUT
+          </div>
+
+          <pre id="outputText">Your output will appear here.</pre>
+
+        </div>
+
+      </section>
+
+
+      <!-- ================= NEXT LESSON ================= -->
+
+      <div class="lesson-navigation">
+
+        <button id="previousLesson">
+          ← Previous
+        </button>
+
+        <button id="nextLesson">
+          Next lesson →
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= EDITOR MODAL ================= -->
+
+  <div
+    class="modal"
+    id="editorModal">
+
+    <div class="modal-box">
+
+      <button
+        class="close-modal"
+        id="closeModal">
+
+        ×
+
+      </button>
+
+      <h2>
+        Interactive JavaScript Editor
+      </h2>
+
+      <p>
+        Write JavaScript below and run it.
+      </p>
+
+      <textarea
+        id="modalEditor"
+        spellcheck="false">let message = "Hello, JavaScript!";
+console.log(message);</textarea>
+
+      <button
+        class="run-button"
+        id="modalRun">
+
+        Run JavaScript
+
+      </button>
+
+      <pre
+        class="modal-output"
+        id="modalOutput"></pre>
+
+    </div>
+
+  </div>
+
+
+  <script src="index.js"></script>
+
+</body>
+</html>

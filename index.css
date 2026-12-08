@@ -1,0 +1,936 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+:root {
+
+  --purple: #4b3f72;
+  --purple-light: #6659a1;
+
+  --dark: #171421;
+  --dark-2: #211c30;
+
+  --white: #ffffff;
+
+  --page: #f5f5f5;
+
+  --border: #d9d9d9;
+
+  --text: #272331;
+
+  --muted: #68636f;
+
+  --green: #27834b;
+
+  --red: #b52a35;
+
+  --code: #0d0925;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background: var(--page);
+
+  color: var(--text);
+
+  line-height: 1.65;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+
+  height: 64px;
+
+  background: var(--dark);
+
+  color: white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 22px;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 50;
+}
+
+
+.logo {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  font-weight: bold;
+
+  font-size: 17px;
+}
+
+
+.logo-symbol {
+
+  width: 34px;
+
+  height: 34px;
+
+  border: 2px solid white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 13px;
+}
+
+
+.lesson-title {
+
+  font-size: 14px;
+
+  opacity: .9;
+}
+
+
+.editor-button {
+
+  background: #2c2540;
+
+  border: 1px solid #61587a;
+
+  color: white;
+
+  padding: 9px 14px;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  transition: .2s;
+}
+
+
+.editor-button:hover {
+
+  background: #42365f;
+}
+
+
+/* =========================================
+   PROGRESS
+========================================= */
+
+.progress-container {
+
+  background: white;
+
+  padding: 12px 25px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+
+.progress-label {
+
+  max-width: 900px;
+
+  margin: auto;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  font-size: 12px;
+
+  color: var(--muted);
+
+  margin-bottom: 7px;
+}
+
+
+.progress-bar {
+
+  max-width: 900px;
+
+  margin: auto;
+
+  height: 6px;
+
+  background: #dedde2;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+
+.progress-fill {
+
+  width: 20%;
+
+  height: 100%;
+
+  background: var(--purple-light);
+
+  transition: width .5s;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page {
+
+  min-height: 100vh;
+
+  padding: 45px 20px 80px;
+}
+
+
+.lesson {
+
+  width: 100%;
+
+  max-width: 900px;
+
+  margin: auto;
+}
+
+
+/* =========================================
+   TEXT
+========================================= */
+
+.lesson-number {
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  color: var(--purple-light);
+
+  letter-spacing: 1px;
+
+  margin-bottom: 8px;
+}
+
+
+.lesson h1 {
+
+  font-size: 35px;
+
+  line-height: 1.2;
+
+  margin-bottom: 25px;
+}
+
+
+.lesson h2 {
+
+  font-size: 25px;
+
+  margin-top: 40px;
+
+  margin-bottom: 13px;
+}
+
+
+.lesson p {
+
+  font-size: 16px;
+
+  margin-bottom: 18px;
+
+  color: #39353f;
+}
+
+
+.lesson strong {
+  color: var(--purple);
+}
+
+
+/* =========================================
+   CODE WINDOWS
+========================================= */
+
+.code-window {
+
+  margin: 25px 0;
+
+  background: var(--code);
+
+  border-radius: 5px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 5px 20px rgba(0,0,0,.12);
+}
+
+
+.code-header {
+
+  background: #211b3c;
+
+  color: #dcd7ed;
+
+  padding: 9px 15px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  font-size: 12px;
+
+  border-bottom: 1px solid #393252;
+}
+
+
+.copy-button {
+
+  background: transparent;
+
+  border: 1px solid #77718c;
+
+  color: white;
+
+  padding: 4px 10px;
+
+  border-radius: 3px;
+
+  cursor: pointer;
+
+  font-size: 11px;
+}
+
+
+.copy-button:hover {
+
+  background: #453d60;
+}
+
+
+.code-window pre {
+
+  padding: 20px;
+
+  overflow-x: auto;
+
+  color: #e7e2f3;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+
+  font-family:
+    Consolas,
+    "Courier New",
+    monospace;
+}
+
+
+/* =========================================
+   GUIDELINES
+========================================= */
+
+.guidelines {
+
+  margin: 20px 0;
+
+  padding-left: 25px;
+}
+
+
+.guidelines li {
+
+  margin: 8px 0;
+
+  color: #3f3b45;
+}
+
+
+/* =========================================
+   QUESTION CARDS
+========================================= */
+
+.question-card {
+
+  background: white;
+
+  border: 1px solid var(--border);
+
+  border-radius: 5px;
+
+  margin: 40px 0;
+
+  padding: 25px;
+
+  box-shadow:
+    0 4px 15px rgba(0,0,0,.04);
+}
+
+
+.question-label {
+
+  display: inline-block;
+
+  font-size: 11px;
+
+  font-weight: bold;
+
+  letter-spacing: 1px;
+
+  color: var(--purple-light);
+
+  margin-bottom: 8px;
+}
+
+
+.question-card h2 {
+
+  margin: 0 0 20px;
+
+  font-size: 21px;
+}
+
+
+.answers {
+
+  display: grid;
+
+  gap: 10px;
+}
+
+
+.answer {
+
+  border: 1px solid #cfcdd4;
+
+  border-radius: 4px;
+
+  padding: 13px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+
+  transition: .15s;
+
+  background: white;
+}
+
+
+.answer:hover {
+
+  background: #f7f5fb;
+
+  border-color: var(--purple-light);
+}
+
+
+.answer input {
+
+  width: 16px;
+
+  height: 16px;
+}
+
+
+.answer.correct {
+
+  border-color: var(--green);
+
+  background: #edf9f1;
+}
+
+
+.answer.incorrect {
+
+  border-color: var(--red);
+
+  background: #fff0f1;
+}
+
+
+.check-button {
+
+  margin-top: 18px;
+
+  background: var(--purple);
+
+  color: white;
+
+  border: none;
+
+  padding: 11px 20px;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+
+.check-button:hover {
+
+  background: #382d5e;
+}
+
+
+.feedback {
+
+  margin-top: 15px;
+
+  font-weight: bold;
+
+  min-height: 25px;
+}
+
+
+/* =========================================
+   CODING CHALLENGE
+========================================= */
+
+.challenge {
+
+  background: #191527;
+
+  color: white;
+
+  border-radius: 5px;
+
+  overflow: hidden;
+
+  margin-top: 50px;
+}
+
+
+.challenge-header {
+
+  background: #28213a;
+
+  padding: 12px 18px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  font-size: 12px;
+
+  color: #c9c2dc;
+}
+
+
+.challenge h2 {
+
+  padding: 20px;
+
+  margin: 0;
+
+  font-size: 20px;
+
+  color: white;
+}
+
+
+.challenge code {
+
+  color: #d2c7f3;
+}
+
+
+#codeEditor,
+#modalEditor {
+
+  width: 100%;
+
+  min-height: 180px;
+
+  resize: vertical;
+
+  background: #0d0925;
+
+  color: #f1edf9;
+
+  border: none;
+
+  outline: none;
+
+  padding: 18px;
+
+  font-family:
+    Consolas,
+    "Courier New",
+    monospace;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+
+.challenge-controls {
+
+  display: flex;
+
+  gap: 10px;
+
+  padding: 15px 18px;
+}
+
+
+.run-button,
+.reset-button {
+
+  border: none;
+
+  padding: 10px 17px;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+
+.run-button {
+
+  background: #f0c94c;
+
+  color: #201a2c;
+}
+
+
+.run-button:hover {
+
+  background: #ffda63;
+}
+
+
+.reset-button {
+
+  background: #403851;
+
+  color: white;
+}
+
+
+.reset-button:hover {
+
+  background: #544a69;
+}
+
+
+.output {
+
+  border-top: 1px solid #332d44;
+
+  padding: 15px 18px;
+}
+
+
+.output-title {
+
+  color: #aaa3b8;
+
+  font-size: 11px;
+
+  margin-bottom: 8px;
+}
+
+
+.output pre {
+
+  color: #ddd8e9;
+
+  min-height: 30px;
+
+  white-space: pre-wrap;
+}
+
+
+/* =========================================
+   LESSON NAVIGATION
+========================================= */
+
+.lesson-navigation {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-top: 45px;
+}
+
+
+.lesson-navigation button {
+
+  background: white;
+
+  border: 1px solid var(--border);
+
+  color: var(--purple);
+
+  padding: 11px 17px;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+
+.lesson-navigation button:hover {
+
+  background: #eeeaf8;
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.modal {
+
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0,0,0,.65);
+
+  display: none;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 20px;
+
+  z-index: 100;
+}
+
+
+.modal.show {
+
+  display: flex;
+}
+
+
+.modal-box {
+
+  width: 100%;
+
+  max-width: 750px;
+
+  background: white;
+
+  border-radius: 7px;
+
+  padding: 25px;
+
+  position: relative;
+}
+
+
+.modal-box h2 {
+
+  margin: 0 0 8px;
+}
+
+
+.modal-box p {
+
+  color: var(--muted);
+
+  margin-bottom: 15px;
+}
+
+
+.close-modal {
+
+  position: absolute;
+
+  right: 15px;
+
+  top: 10px;
+
+  background: transparent;
+
+  border: none;
+
+  font-size: 30px;
+
+  cursor: pointer;
+
+  color: #555;
+}
+
+
+.modal-output {
+
+  background: #171421;
+
+  color: white;
+
+  min-height: 80px;
+
+  padding: 15px;
+
+  margin-top: 15px;
+
+  white-space: pre-wrap;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .header {
+
+    padding: 0 12px;
+  }
+
+
+  .lesson-title {
+
+    display: none;
+  }
+
+
+  .logo {
+
+    font-size: 15px;
+  }
+
+
+  .editor-button {
+
+    font-size: 11px;
+
+    padding: 8px;
+  }
+
+
+  .page {
+
+    padding: 30px 15px;
+  }
+
+
+  .lesson h1 {
+
+    font-size: 28px;
+  }
+
+
+  .lesson h2 {
+
+    font-size: 22px;
+  }
+
+
+  .lesson p {
+
+    font-size: 15px;
+  }
+
+
+  .question-card {
+
+    padding: 18px;
+  }
+
+
+  .code-window pre {
+
+    font-size: 12px;
+  }
+
+
+  .challenge h2 {
+
+    font-size: 18px;
+  }
+
+
+  .lesson-navigation {
+
+    gap: 10px;
+  }
+
+}
+
+
+@media (max-width: 430px) {
+
+  .progress-container {
+
+    padding: 10px 14px;
+  }
+
+
+  .progress-label {
+
+    font-size: 10px;
+  }
+
+
+  .question-card h2 {
+
+    font-size: 18px;
+  }
+
+
+  .lesson-navigation button {
+
+    font-size: 12px;
+
+    padding: 9px 12px;
+  }
+
+}
